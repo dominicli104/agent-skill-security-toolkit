@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Security Auditor"
+  short_description: "Review agent skills before installation or update"
+  default_prompt: "Use $agent-skill-security-auditor to inspect this skill before installation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Discovery Analyst"
+  short_description: "Find and compare skills without installing them"
+  default_prompt: "Use $agent-skill-discovery-analyst to shortlist suitable skills and route them for security review."
