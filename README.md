@@ -46,3 +46,7 @@ The script returns structured JSON containing file hashes, heuristic findings, c
 - Third-party security scanners are optional and are neither bundled nor automatically installed. Review and authorize the scanner and its data-handling settings separately.
 - Reassess a skill whenever its exact contents, dependencies, permissions, or revision change.
 
+## License
+
+This toolkit and both skill packages are licensed under the [MIT License](LICENSE).
+Each individual skill also includes its own copy of the licence for standalone distribution.
